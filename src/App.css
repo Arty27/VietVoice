@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #0f1117;
+  color: #f0f0f0;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.header h1 {
+  font-size: 2.5rem;
+  color: #ffd700;
+  letter-spacing: 2px;
+}
+.subtitle {
+  color: #888;
+  margin-top: 0.4rem;
+}
+
+/* Category Nav */
+.category-nav {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cat-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  background: #1e2130;
+  border: 1px solid #2e3347;
+  border-radius: 999px;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.cat-btn:hover {
+  border-color: #ffd700;
+  color: #fff;
+}
+.cat-btn.active {
+  background: #ffd700;
+  color: #0f1117;
+  border-color: #ffd700;
+  font-weight: 600;
+}
+
+/* Pronunciation Banner */
+.pronunciation-banner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #1a1f35;
+  border: 1px solid #ffd700;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+  transition: background 0.1s;
+}
+
+.pronunciation-banner.flash {
+  background: #2a2510;
+}
+
+.banner-viet {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffd700;
+}
+.banner-roman {
+  color: #888;
+  font-style: italic;
+  flex: 1;
+}
+
+.replay-btn {
+  background: none;
+  border: 1px solid #444;
+  color: #ccc;
+  border-radius: 8px;
+  padding: 0.3rem 0.75rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+.replay-btn:hover {
+  border-color: #ffd700;
+  color: #ffd700;
+}
+
+/* Word Grid */
+.word-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.word-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1.2rem 1rem;
+  background: #1e2130;
+  border: 1px solid #2e3347;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.15s;
+  position: relative;
+}
+
+.word-card:hover {
+  border-color: #ffd700;
+  transform: translateY(-2px);
+}
+.word-card.active {
+  border-color: #ffd700;
+  background: #22201a;
+}
+
+.english {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #f0f0f0;
+}
+.vietnamese {
+  font-size: 1.1rem;
+  color: #ffd700;
+  font-weight: 700;
+}
+.romanized {
+  font-size: 0.75rem;
+  color: #666;
+  font-style: italic;
+}
+.speaker-icon {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  font-size: 0.9rem;
+}
