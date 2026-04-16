@@ -24,6 +24,17 @@ export const categories = [
       { english: "Noodles", vietnamese: "Mì", romanized: "Mee" },
       { english: "Delicious", vietnamese: "Ngon", romanized: "Ngon" },
       { english: "The bill", vietnamese: "Tính tiền", romanized: "Ting tyen" },
+      { english: "Vegetarian", vietnamese: "Ăn chay", romanized: "An chay" },
+      {
+        english: "Only vegetarian",
+        vietnamese: "Chỉ ăn chay",
+        romanized: "Chee an chay",
+      },
+      {
+        english: "No Fish Oil",
+        vietnamese: "Không dùng dầu cá",
+        romanized: "Khong zoong zau ka",
+      },
     ],
   },
   {
@@ -48,6 +59,16 @@ export const categories = [
         english: "How much?",
         vietnamese: "Bao nhiêu?",
         romanized: "Bow nyew?",
+      },
+      {
+        english: "Washroom",
+        vietnamese: "Nhà vệ sinh",
+        romanized: "Nya veh sinh",
+      },
+      {
+        english: "Bus stop",
+        vietnamese: "Trạm xe buýt",
+        romanized: "Cham seh bu-it",
       },
     ],
   },
